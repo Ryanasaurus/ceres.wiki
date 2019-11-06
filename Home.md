@@ -1,3 +1,1 @@
-Welcome to the ceres wiki!
-
-Game Design Document
+# Game Design Document
